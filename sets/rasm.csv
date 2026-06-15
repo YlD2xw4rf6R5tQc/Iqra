@@ -1,0 +1,36 @@
+set_title,Arabic Rasm and Dots
+set_description,Letter shapes that share a rasm and differ by dot placement.
+
+question,a,b,c,d,correct,time_limit
+{size:large|ب ت ث},Same rasm; differ by dots below/above,One dot below; b,Two dots above; t,Three dots above; th,a,15
+{size:huge|ب},Two dots above; t,Three dots above; th,Same rasm; differ by dots,One dot below; b,d,15
+{size:huge|ت},Same rasm; differ by dots,One dot below; j,Two dots above; t,Three dots above; th,c,15
+{size:huge|ث},No dot; ḥ,Three dots above; th,Same rasm; differ by dots,One dot below; j,b,15
+{size:large|ج ح خ},Same rasm; differ by dots,One dot below; j,No dot; ḥ,One dot above; kh,a,15
+{size:huge|ج},No dot; ḥ,One dot above; kh,Same rasm; differ by dot,One dot below; j,d,15
+{size:huge|ح},Same rasm; differ by dot,No dot; d,No dot; ḥ,One dot above; kh,c,15
+{size:huge|خ},One dot above; dh,One dot above; kh,Same rasm; differ by dot,No dot; d,b,15
+{size:large|د ذ},Same rasm; differ by dot,No dot; d,One dot above; dh,No dot; r,a,15
+{size:huge|د},One dot above; dh,Same rasm; differ by dot,No dot; r,No dot; d,d,15
+{size:huge|ذ},No dot; r,One dot above; z,One dot above; dh,Same rasm; differ by dot,c,15
+{size:large|ر ز},Same rasm; differ by dots,Same rasm; differ by dot,No dot; r,One dot above; z,b,15
+{size:huge|ر},No dot; r,One dot above; z,Same rasm; differ by dots,No dots; s,a,15
+{size:huge|ز},Same rasm; differ by dots,No dots; s,Three dots above; sh,One dot above; z,d,15
+{size:large|س ش},Three dots above; sh,Same rasm; differ by dot,Same rasm; differ by dots,No dots; s,c,15
+{size:huge|س},No dot; ṣ,No dots; s,Three dots above; sh,Same rasm; differ by dot,b,15
+{size:huge|ش},Three dots above; sh,Same rasm; differ by dot,No dot; ṣ,One dot above; ḍ,a,15
+{size:large|ص ض},No dot; ṣ,One dot above; ḍ,No dot; ṭ,Same rasm; differ by dot,d,15
+{size:huge|ص},Same rasm; differ by dot,No dot; ṭ,No dot; ṣ,One dot above; ḍ,c,15
+{size:huge|ض},One dot above; ẓ,One dot above; ḍ,Same rasm; differ by dot,No dot; ṭ,b,15
+{size:large|ط ظ},Same rasm; differ by dot,No dot; ṭ,One dot above; ẓ,No dot; ʿ,a,15
+{size:huge|ط},One dot above; ẓ,Same rasm; differ by dot,No dot; ʿ,No dot; ṭ,d,15
+{size:huge|ظ},No dot; ʿ,One dot above; gh,One dot above; ẓ,Same rasm; differ by dot,c,15
+{size:large|ع غ},Similar rasm; differ by dot count,Same rasm; differ by dot,No dot; ʿ,One dot above; gh,b,15
+{size:huge|ع},No dot; ʿ,One dot above; gh,Similar rasm; differ by dot count,One dot above; f,a,15
+{size:huge|غ},Similar rasm; differ by dot count,One dot above; f,Two dots above; q,One dot above; gh,d,15
+{size:large|ف ق},Two dots above; q,Similar final rasm; differ by dots,Similar rasm; differ by dot count,One dot above; f,c,15
+{size:huge|ف},One dot above; n,One dot above; f,Two dots above; q,Similar final rasm; differ by dots,b,15
+{size:huge|ق},Two dots above; q,Similar final rasm; differ by dots,One dot above; n,Two dots below; y,a,15
+{size:large|ن ي},One dot above; n,Two dots below; y,Same rasm; differ by dots below/above,Similar final rasm; differ by dots,d,15
+{size:huge|ن},Same rasm; differ by dots below/above,One dot below; b,One dot above; n,Two dots below; y,c,15
+{size:huge|ي},Two dots above; t,Two dots below; y,Same rasm; differ by dots below/above,One dot below; b,b,15

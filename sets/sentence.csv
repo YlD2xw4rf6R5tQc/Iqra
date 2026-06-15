@@ -1,0 +1,49 @@
+set_title,Qur'anic Arabic Sentences
+set_description,Core words and simple sentence patterns with Qur'anic vocabulary.
+
+question,a,b,c,d,correct,time_limit
+ٱللَّه,Allah; God,Lord,Book; scripture,Sign; verse,a,15
+رَبّ,Book; scripture,Sign; verse,People; nation,Lord,d,15
+كِتَاب,People; nation,Earth; land,Book; scripture,Sign; verse,c,15
+آيَة,Heaven; sky,Sign; verse,People; nation,Earth; land,b,15
+قَوْم,People; nation,Earth; land,Heaven; sky,Day,a,15
+أَرْض,Heaven; sky,Day,People,Earth; land,d,15
+سَمَاء,People,Messenger,Heaven; sky,Day,c,15
+يَوْم,Truth,Day,People,Messenger,b,15
+نَاس,People,Messenger,Truth,Good,a,15
+رَسُول,Truth,Good,Light,Messenger,d,15
+حَقّ,Light,Water,Truth,Good,c,15
+خَيْر,House,Good,Light,Water,b,15
+نُور,Light,Water,House,From,a,15
+مَاء,House,From,In,Water,d,15
+بَيْت,In,To,House,From,c,15
+مِن,On; upon,From,In,To,b,15
+فِي,In,To,On; upon,About; from,a,15
+إِلَىٰ,On; upon,About; from,With,To,d,15
+عَلَىٰ,With,No; not,On; upon,About; from,c,15
+عَن,Indeed,About; from,With,No; not,b,15
+مَعَ,With,No; not,Indeed,Was; is,a,15
+لَا,Indeed,Was; is,He said,No; not,d,15
+إِنَّ,He said,They said,Indeed,Was; is,c,15
+كَانَ,He came,Was; is,He said,They said,b,15
+قَالَ,He said,They said,He came,He knew,a,15
+قَالُوا,He came,He knew,He saw,They said,d,15
+جَاءَ,He saw,He made; placed,He came,He knew,c,15
+عَلِمَ,Allah is my Lord,He knew,He saw,He made; placed,b,15
+رَأَىٰ,He saw,He made; placed,Allah is my Lord,This is a book,a,15
+جَعَلَ,Allah is my Lord,This is a book,This is a sign; this is a verse,He made; placed,d,15
+ٱللَّهُ رَبِّي,This is a sign; this is a verse,The book is in the house,Allah is my Lord,This is a book,c,15
+هَٰذَا كِتَابٌ,The water is in the earth; land,This is a book,This is a sign; this is a verse,The book is in the house,b,15
+هَٰذِهِ آيَةٌ,This is a sign; this is a verse,The book is in the house,The water is in the earth; land,A messenger came,a,15
+ٱلْكِتَابُ فِي ٱلْبَيْتِ,The water is in the earth; land,A messenger came,The messenger said,The book is in the house,d,15
+ٱلْمَاءُ فِي ٱلْأَرْضِ,The messenger said,They said truthfully,The water is in the earth; land,A messenger came,c,15
+جَاءَ رَسُولٌ,There is no good in this,A messenger came,The messenger said,They said truthfully,b,15
+قَالَ ٱلرَّسُولُ,The messenger said,They said truthfully,There is no good in this,Indeed Allah is with us,a,15
+قَالُوا حَقًّا,There is no good in this,Indeed Allah is with us,The people were in the land,They said truthfully,d,15
+لَا خَيْرَ فِي هَٰذَا,The people were in the land,The people saw a light,There is no good in this,Indeed Allah is with us,c,15
+إِنَّ ٱللَّهَ مَعَنَا,Allah made a light,Indeed Allah is with us,The people were in the land,The people saw a light,b,15
+كَانَ ٱلْقَوْمُ فِي ٱلْأَرْضِ,The people were in the land,The people saw a light,Allah made a light,The messenger knew the truth,a,15
+رَأَىٰ ٱلنَّاسُ نُورًا,Allah made a light,The messenger knew the truth,From the earth to the heaven/sky,The people saw a light,d,15
+جَعَلَ ٱللَّهُ نُورًا,From the earth to the heaven/sky,Allah; God,Allah made a light,The messenger knew the truth,c,15
+عَلِمَ ٱلرَّسُولُ ٱلْحَقَّ,Lord,The messenger knew the truth,From the earth to the heaven/sky,Allah; God,b,15
+مِنَ ٱلْأَرْضِ إِلَى ٱلسَّمَاءِ,From the earth to the heaven/sky,Allah; God,Lord,Book; scripture,a,15

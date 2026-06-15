@@ -1,0 +1,36 @@
+set_title,Qur'anic Particles: min and man
+set_description,Forms and attached variants of min and man in Qur'anic Arabic.
+
+question,a,b,c,d,correct,time_limit
+مِن,From,From; of,And from,Then from,a,15
+مِنْ,From; of,And from,Then from,From,a,15
+مِنَ,Then from,Surely from,From; of,And from,c,15
+وَمِن,And surely from,And from,Then from,Surely from,b,15
+فَمِن,Then from,Surely from,And surely from,From me,a,15
+لَمِن,And surely from,From me,From us,Surely from,d,15
+وَلَمِن,From us,From you masculine singular,And surely from,From me,c,15
+مِنِّي,From you feminine singular,From me,From us,From you masculine singular,b,15
+مِنَّا,From us,From you masculine singular,From you feminine singular,From you two,a,15
+مِنْكَ,From you feminine singular,From you two,From you all,From you masculine singular,d,15
+مِنْكِ,From you all,From you all feminine,From you feminine singular,From you two,c,15
+مِنْكُمَا,From him; from it,From you two,From you all,From you all feminine,b,15
+مِنْكُم,From you all,From you all feminine,From him; from it,From her; from it,a,15
+مِنْكُنَّ,From him; from it,From her; from it,From them both,From you all feminine,d,15
+مِنْهُ,From them both,From them,From him; from it,From her; from it,c,15
+مِنْهَا,From them feminine,From her; from it,From them both,From them,b,15
+مِنْهُمَا,From them both,From them,From them feminine,Who; whoever,a,15
+مِنْهُم,From them feminine,Who; whoever,And whoever,From them,d,15
+مِنْهُنَّ,And whoever,So whoever,From them feminine,Who; whoever,c,15
+مَن,Then is one who,Who; whoever,And whoever,So whoever,b,15
+مَنْ,Who; whoever,And whoever,So whoever,Then is one who,a,15
+مَنِ,And whoever,So whoever,Then is one who,Who; whoever,d,15
+وَمَن,Then is one who,Or is one who,And whoever,So whoever,c,15
+فَمَن,For whom; to whom,So whoever,Then is one who,Or is one who,b,15
+أَفَمَن,Then is one who,Or is one who,For whom; to whom,With whom; in whom,a,15
+أَوَمَن,For whom; to whom,With whom; in whom,From whom; from whoever,And is one who,d,15
+لِمَن,From whom; from whoever,About whom; from whom,For whom; to whom,With whom; in whom,c,15
+بِمَن,From what; from that which,With whom; in whom,From whom; from whoever,About whom; from whom,b,15
+مِمَّن,From whom; from whoever,About whom; from whom,From what; from that which,About what; from what,a,15
+عَمَّن,From what; from that which,About what; from what,From,About whom; from whom,d,15
+مِمَّا,From,From; of,From what; from that which,About what; from what,c,15
+عَمَّا,And from,About what; from what,From,From; of,b,15

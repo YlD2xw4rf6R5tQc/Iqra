@@ -1,0 +1,6 @@
+term,definition
+Inline image,Images work like ![study book](img/markdown-sample.svg) beside text.
+Colored text,"Use {color:red|red}, {color:#3478f6|blue hex}, or {color:green|green} text."
+Text sizes,"Try {size:small|small}, normal, {size:large|large}, and {size:huge|huge} text."
+Styled span,Combine styles with {color:purple;size:large|large purple text}.
+Mixed formatting,"Combine **bold**, *italic*, __underline__, `code`, and [links](https://example.com)."

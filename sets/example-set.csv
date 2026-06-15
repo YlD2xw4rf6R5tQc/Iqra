@@ -1,0 +1,29 @@
+set_title,Qur'anic Arabic: Common Words
+set_description,Frequent Qur'anic words and short meanings for fast recognition.
+
+question,a,b,c,d,correct,time_limit
+مِن,From,Allah; God,In,Indeed,a,15
+ٱللَّه,In,Indeed,Upon; on,Allah; God,d,15
+فِي,Upon; on,Who; which,In,Indeed,c,15
+إِنَّ,No; not,Indeed,Upon; on,Who; which,b,15
+عَلَىٰ,Upon; on,Who; which,No; not,What; that which,a,15
+ٱلَّذِي,No; not,What; that which,Lord,Who; which,d,15
+لَا,Lord,To; toward,No; not,What; that which,c,15
+مَا,Not,What; that which,Lord,To; toward,b,15
+رَبّ,Lord,To; toward,Not,Who; whoever,a,15
+إِلَىٰ,Not,Who; whoever,If,To; toward,d,15
+مَا,If,That; to,Not,Who; whoever,c,15
+مَن,Except,Who; whoever,If,That; to,b,15
+إِن,If,That; to,Except,That,a,15
+أَن,Except,That,About; from,That; to,d,15
+إِلَّا,About; from,Earth; land,Except,That,c,15
+ذَٰلِك,Indeed; already,That,About; from,Earth; land,b,15
+عَن,About; from,Earth; land,Indeed; already,When,a,15
+أَرْض,Indeed; already,When,People; nation,Earth; land,d,15
+قَد,People; nation,Sign; verse,Indeed; already,When,c,15
+إِذَا,That; indeed,When,People; nation,Sign; verse,b,15
+قَوْم,People; nation,Sign; verse,That; indeed,Every; all,a,15
+آيَة,That; indeed,Every; all,Did not,Sign; verse,d,15
+أَنَّ,Did not,From,That; indeed,Every; all,c,15
+كُلّ,Allah; God,Every; all,Did not,From,b,15
+لَم,Did not,From,Allah; God,In,a,15

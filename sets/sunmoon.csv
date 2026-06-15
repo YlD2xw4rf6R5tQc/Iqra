@@ -1,0 +1,34 @@
+set_title,Sun and Moon Letters
+set_description,Letters that do or do not assimilate the lam in al-.
+
+question,a,b,c,d,correct,time_limit
+{size:large|Sun letters},Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,Sun letter; al becomes ath-,a,15
+{size:large|Moon letters},Sun letter; al becomes at-,Sun letter; al becomes ath-,Sun letter; al becomes ad-,Letters that do not assimilate the lām in {size:large|ال},d,15
+{size:huge|ت},Sun letter; al becomes ad-,Sun letter; al becomes adh-,Sun letter; al becomes at-,Sun letter; al becomes ath-,c,15
+{size:huge|ث},Sun letter; al becomes ar-,Sun letter; al becomes ath-,Sun letter; al becomes ad-,Sun letter; al becomes adh-,b,15
+{size:huge|د},Sun letter; al becomes ad-,Sun letter; al becomes adh-,Sun letter; al becomes ar-,Sun letter; al becomes az-,a,15
+{size:huge|ذ},Sun letter; al becomes ar-,Sun letter; al becomes az-,Sun letter; al becomes as-,Sun letter; al becomes adh-,d,15
+{size:huge|ر},Sun letter; al becomes as-,Sun letter; al becomes ash-,Sun letter; al becomes ar-,Sun letter; al becomes az-,c,15
+{size:huge|ز},Sun letter; al becomes aṣ-,Sun letter; al becomes az-,Sun letter; al becomes as-,Sun letter; al becomes ash-,b,15
+{size:huge|س},Sun letter; al becomes as-,Sun letter; al becomes ash-,Sun letter; al becomes aṣ-,Sun letter; al becomes aḍ-,a,15
+{size:huge|ش},Sun letter; al becomes aṣ-,Sun letter; al becomes aḍ-,Sun letter; al becomes aṭ-,Sun letter; al becomes ash-,d,15
+{size:huge|ص},Sun letter; al becomes aṭ-,Sun letter; al becomes aẓ-,Sun letter; al becomes aṣ-,Sun letter; al becomes aḍ-,c,15
+{size:huge|ض},Sun letter; al becomes al-l-,Sun letter; al becomes aḍ-,Sun letter; al becomes aṭ-,Sun letter; al becomes aẓ-,b,15
+{size:huge|ط},Sun letter; al becomes aṭ-,Sun letter; al becomes aẓ-,Sun letter; al becomes al-l-,Sun letter; al becomes an-,a,15
+{size:huge|ظ},Sun letter; al becomes al-l-,Sun letter; al becomes an-,Moon letter; al stays al-,Sun letter; al becomes aẓ-,d,15
+{size:huge|ل},Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},Sun letter; al becomes al-l-,Sun letter; al becomes an-,c,15
+{size:huge|ن},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes an-,Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},b,15
+{size:huge|ا},Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,a,15
+{size:huge|ب},Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,Moon letter; al stays al-,d,15
+{size:huge|ج},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},c,15
+{size:huge|ح},Sun letter; al becomes at-,Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},b,15
+{size:huge|خ},Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,a,15
+{size:huge|ع},Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,Moon letter; al stays al-,d,15
+{size:huge|غ},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},c,15
+{size:huge|ف},Sun letter; al becomes at-,Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},b,15
+{size:huge|ق},Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,a,15
+{size:huge|ك},Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,Moon letter; al stays al-,d,15
+{size:huge|م},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},c,15
+{size:huge|ه},Sun letter; al becomes at-,Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},b,15
+{size:huge|و},Moon letter; al stays al-,Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,a,15
+{size:huge|ي},Letters that assimilate the lām in {size:large|ال},Letters that do not assimilate the lām in {size:large|ال},Sun letter; al becomes at-,Moon letter; al stays al-,d,15
