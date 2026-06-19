@@ -39,5 +39,5 @@ export const builtInSetFiles = [
 
 export const masteryTarget = 4;
 export const wrongDelayMs = 3000;
-export const answerColors = ["orange", "blue", "green", "red"];
+export const answerColors = ["blue", "green", "red", "purple"];
 export const masteryLevels = ["Unknown", "Needs Review", "Familiar", "Proficient", "Mastered"];

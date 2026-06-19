@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/iqralogoroman.png" alt="Iqra logo" width="128" />
+  <img src="img/iqralogosmol.png" alt="Iqra logo" width="128" />
 </p>
 
 # Iqra

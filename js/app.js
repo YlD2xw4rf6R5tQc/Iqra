@@ -103,14 +103,31 @@ function renderDiscover() {
 }
 
 function renderSetCard(set) {
+  const type = getSetType(set);
   return `
     <button class="set-card" type="button" data-set-id="${escapeHtml(set.id)}">
-      <span class="set-source">${escapeHtml(set.source)}</span>
+      <span class="set-card-tags">
+        <span class="set-source">${escapeHtml(set.source)}</span>
+        ${renderSetTypePill(type)}
+      </span>
       <strong>${escapeHtml(set.title)}</strong>
       <span class="rich-text">${renderRichInline(set.description || "No description yet.")}</span>
       <small>${set.cards.length} terms</small>
     </button>
   `;
+}
+
+function getSetType(set) {
+  const isQuizSet = set.cards.length > 0 && set.cards.every((card) => {
+    const optionCount = card.options?.length || 0;
+    return optionCount >= 2 && optionCount <= 4;
+  });
+  return isQuizSet ? "set" : "flash-card";
+}
+
+function renderSetTypePill(type) {
+  const label = type === "set" ? "Set" : "Flash Card";
+  return `<span class="set-type-pill ${type}">${label}</span>`;
 }
 
 function renderCreate() {
@@ -251,12 +268,16 @@ function updateCreateRowPreview(row) {
 function renderSetDetail() {
   const set = getSelectedSet();
   if (!set) return route("discover");
+  const type = getSetType(set);
   els.app.className = "page";
   els.app.innerHTML = `
     <section class="set-detail-hero">
       <button class="text-button" type="button" data-action="back">Back to Discover</button>
       <div class="set-detail-main">
-        <span class="set-source">${escapeHtml(set.source)}</span>
+        <span class="set-card-tags">
+          <span class="set-source">${escapeHtml(set.source)}</span>
+          ${renderSetTypePill(type)}
+        </span>
         <h1>${escapeHtml(set.title)}</h1>
         <p class="rich-text">${renderRichInline(set.description || "No description yet.")}</p>
         <div class="detail-actions">

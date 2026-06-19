@@ -5,12 +5,13 @@
   --line: #dfe5eb;
   --surface: #ffffff;
   --soft: #f4f7fa;
-  --brand: #8f47a7;
-  --brand-dark: #753687;
+  --brand: #0f6b3d;
+  --brand-dark: #084629;
   --blue: #3478f6;
   --orange: #ff9f1c;
   --green: #06c96f;
   --red: #ff402f;
+  --purple: #8f47a7;
   --shadow: 0 12px 32px rgba(26, 31, 38, 0.12);
   --mastery-0: #e8f0f3;
   --mastery-1: #ffb7ad;
@@ -107,7 +108,7 @@ button:active {
   justify-content: space-between;
   gap: 20px;
   min-height: 68px;
-  padding: 0 28px;
+  padding: 7px 28px 8px; /* maybe the 7px should be 6 or 6.5 */
   border-bottom: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(12px);
@@ -162,7 +163,7 @@ button:active {
 .nav-button.active,
 .nav-button:hover {
   color: var(--brand-dark);
-  background: #f4e8f7;
+  background: #e8f7f1;
 }
 
 .page {
@@ -203,6 +204,37 @@ body.study-locked .site-footer {
   text-transform: uppercase;
 }
 
+.set-card-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.set-card-tags .set-source {
+  margin: 0;
+}
+
+.set-type-pill {
+  display: inline-grid;
+  place-items: center;
+  min-height: 24px;
+  padding: 0 9px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 950;
+  line-height: 1;
+}
+
+.set-type-pill.flash-card {
+  background: var(--red);
+}
+
+.set-type-pill.set {
+  background: var(--blue);
+}
+
 h1,
 h2,
 p {
@@ -236,7 +268,7 @@ h1 {
 }
 
 .set-card:hover {
-  border-color: rgba(143, 71, 167, 0.45);
+  border-color: rgba(15, 107, 61, 0.45);
   box-shadow: var(--shadow);
   transform: translateY(-1px);
 }
@@ -245,7 +277,7 @@ h1 {
   font-size: 1.35rem;
 }
 
-.set-card span:not(.set-source),
+.set-card > span.rich-text,
 .set-card small,
 .set-detail-main p,
 #create-status {
@@ -334,7 +366,7 @@ textarea {
   border: 1px dashed #a9b3bf;
   border-radius: 8px;
   color: var(--brand-dark);
-  background: #fbf7fc;
+  background: #f2fbf7;
   font-weight: 900;
 }
 
@@ -453,7 +485,7 @@ textarea {
   place-items: center;
   min-height: 150px;
   border-radius: 8px;
-  background: #f4e8f7;
+  background: #e8f7f1;
   color: var(--brand-dark);
 }
 
@@ -579,6 +611,11 @@ textarea {
 
 .wait-pill.hidden {
   display: none;
+}
+
+#mastery-pill,
+#mastery-ring {
+  margin-top: 45px;
 }
 
 .mastery-control {
@@ -956,6 +993,10 @@ textarea {
 
 .game-answer.red {
   background: var(--red);
+}
+
+.game-answer.purple {
+  background: var(--purple);
 }
 
 .game-answer.correct {
